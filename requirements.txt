@@ -1,0 +1,5 @@
+# For the parts that run on a laptop (cleaning, checking, reading exports).
+# olmOCR itself is installed separately on the GPU server, see README.md.
+jupyter
+pytest
+dkpro-cassis

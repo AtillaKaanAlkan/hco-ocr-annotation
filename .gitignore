@@ -1,0 +1,10 @@
+# PDFs, OCR output and texts are shared separately, not through git
+data/pdfs/*
+data/text/*
+workspace/
+!data/pdfs/README.md
+!data/text/README.md
+
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
