@@ -13,6 +13,7 @@ PDF scans ──olmOCR 2──▶ raw text ──cleaning──▶ .txt files �
 |---|---|
 | OCR with olmOCR 2, cleaning, checking the text | [`notebooks/01_ocr_with_olmocr.ipynb`](notebooks/01_ocr_with_olmocr.ipynb) |
 | Installing INCEpTION, setting up the project, annotating, exporting | [`docs/inception_guide.md`](docs/inception_guide.md) |
+| Smithsonian annual reports: OCR of the publication lists, page by page, and comparison with other OCR versions | [`notebooks/02_smithsonian_reports.ipynb`](notebooks/02_smithsonian_reports.ipynb) |
 
 **Students:** you receive the `.txt` files ready to annotate, and an INCEpTION account. Read the notebook to know where the text comes from and what errors to expect, then go to part 5 of the INCEpTION guide.
 
@@ -20,7 +21,9 @@ PDF scans ──olmOCR 2──▶ raw text ──cleaning──▶ .txt files �
 
 ```
 notebooks/01_ocr_with_olmocr.ipynb   the OCR pipeline, explained step by step
+notebooks/02_smithsonian_reports.ipynb  Smithsonian annual reports: publication lists, page by page
 hco_text/clean.py                    cleaning functions used by the notebook and the scripts
+hco_text/reports.py                  helpers for notebook 02 (download, page detection, comparison)
 scripts/run_olmocr.sh                runs olmOCR on every PDF in data/pdfs/ (GPU)
 scripts/prepare_for_inception.py     olmOCR results → cleaned .txt files + manifest.csv
 scripts/read_inception_export.py     INCEpTION export (UIMA CAS JSON) → entities and relations
